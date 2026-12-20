@@ -1,0 +1,7 @@
+data/
+test-results/
+playwright-report/
+design/
+tests/
+.env*
+!.env.example
