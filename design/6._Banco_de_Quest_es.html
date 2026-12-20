@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Banco de Questões</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-44">
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Banco de questões</h1>
+        <button id="open-filters-btn" type="button" class="min-h-[44px] px-gutter-md rounded-full bg-surface-container border border-outline-variant text-on-surface inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-primary-light" aria-hidden="true">tune</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Filtros</span>
+        </button>
+      </div>
+
+      <!-- Busca por palavra-chave -->
+      <div class="relative flex items-center">
+        <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-gutter-lg pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" placeholder="Buscar por tema, doença ou banca..." class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline pl-12 pr-gutter-lg text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+      </div>
+
+      <!-- Chips de filtro rápido -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs -mx-page-margin px-page-margin">
+        <button type="button" aria-pressed="true" class="min-h-[40px] px-gutter-md rounded-full bg-primary-container border border-primary-light text-on-primary-container inline-flex items-center gap-gutter-xs shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">INEP</span>
+        </button>
+        <button type="button" aria-pressed="true" class="min-h-[40px] px-gutter-md rounded-full bg-primary-container border border-primary-light text-on-primary-container inline-flex items-center gap-gutter-xs shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Não resolvidas</span>
+        </button>
+        <button type="button" aria-pressed="false" class="min-h-[40px] px-gutter-md rounded-full bg-surface-container border border-outline-variant text-on-surface-variant inline-flex items-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Clínica Médica</span>
+        </button>
+        <button type="button" aria-pressed="false" class="min-h-[40px] px-gutter-md rounded-full bg-surface-container border border-outline-variant text-on-surface-variant inline-flex items-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">2024</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">148 questões encontradas</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Mais recentes</span>
+      </div>
+
+      <!-- Lista de questões -->
+      <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs flex-wrap">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Cardiologia</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container">Média</span>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-label="Não resolvida">radio_button_unchecked</span>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface line-clamp-2">
+          Paciente masculino, 58 anos, hipertenso e tabagista, chega ao pronto-socorro com dor retroesternal opressiva irradiada para membro superior esquerdo há 90 minutos...
+        </p>
+        <footer class="flex items-center justify-between text-on-surface-variant pt-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">INEP Revalida • 2024</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Resolver →</span>
+        </footer>
+      </article>
+
+      <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs flex-wrap">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Pediatria</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">Fácil</span>
+          </div>
+          <span class="material-symbols-outlined text-success text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Acertada">check_circle</span>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface line-clamp-2">
+          Lactente de 8 meses é trazido à UBS para consulta de puericultura. Mãe relata aleitamento materno exclusivo até os 6 meses e introdução alimentar adequada...
+        </p>
+        <footer class="flex items-center justify-between text-on-surface-variant pt-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">ENARE Residência • 2023</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Revisar →</span>
+        </footer>
+      </article>
+
+      <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs flex-wrap">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Ginecologia e Obstetrícia</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container">Difícil</span>
+          </div>
+          <span class="material-symbols-outlined text-error text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Errada">cancel</span>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface line-clamp-2">
+          Gestante primigesta, 34 semanas, apresenta pressão arterial de 160x110 mmHg em duas aferições associada a escotomas cintilantes e dor em hipocôndrio direito...
+        </p>
+        <footer class="flex items-center justify-between text-on-surface-variant pt-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">FGV • 2023</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Revisar →</span>
+        </footer>
+      </article>
+    </main>
+
+    <!-- Botão flutuante Resolver estas questões -->
+    <div class="fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-[390px] px-page-margin z-30">
+      <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-12 w-full px-gutter-xl rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center gap-gutter-sm shadow-xl shadow-surface/80">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary tabular-nums">Resolver estas questões (148)</span>
+      </button>
+    </div>
+
+    <!-- Bottom Sheet de Filtros (oculto por padrão, abre ao tocar em Filtros) -->
+    <div id="filter-sheet" class="fixed inset-0 bg-surface/80 z-50 flex items-end justify-center hidden" hidden>
+      <div class="w-full max-w-[390px] bg-surface-container border-t border-outline rounded-t-xl p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Filtrar questões</h2>
+          <button id="close-filters-btn" type="button" aria-label="Fechar filtros" class="min-h-[44px] min-w-[44px] rounded-full bg-surface-container-high text-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Dificuldade</span>
+            <div class="flex gap-gutter-sm">
+              <button type="button" class="min-h-[40px] px-gutter-md rounded-full bg-success-container text-on-success-container font-label text-label-md">Fácil</button>
+              <button type="button" class="min-h-[40px] px-gutter-md rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Média</button>
+              <button type="button" class="min-h-[40px] px-gutter-md rounded-full bg-error-container text-on-error-container font-label text-label-md">Difícil</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Banca</span>
+            <div class="flex gap-gutter-sm">
+              <button type="button" class="min-h-[40px] px-gutter-md rounded-full bg-primary-container border border-primary-light text-on-primary-container font-label text-label-md">INEP</button>
+              <button type="button" class="min-h-[40px] px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant font-label text-label-md">FGV</button>
+            </div>
+          </div>
+        </div>
+        <button id="apply-filters-btn" type="button" class="min-h-[48px] w-full rounded-md bg-primary border border-primary-light/40 text-on-primary font-label text-label-lg">Aplicar filtros</button>
+      </div>
+    </div>
+
+    <!-- Barra inferior fixa (5 abas) -->
+    <nav aria-label="Navegação principal" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low/95 border-t border-outline-variant px-gutter-sm py-gutter-sm z-40">
+      <div class="grid grid-cols-5 items-center">
+        <a href="#inicio" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Início</span>
+        </a>
+        <a href="#questoes" aria-current="page" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-primary-light">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">quiz</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Questões</span>
+        </a>
+        <a href="#simulados" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface relative">
+          <span class="w-11 h-11 -mt-5 rounded-full bg-primary border border-primary-light/50 text-on-primary shadow-lg shadow-primary/30 flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">play_arrow</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Simulados</span>
+        </a>
+        <a href="#desempenho" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Desempenho</span>
+        </a>
+        <a href="#perfil" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Perfil</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var sheet = document.getElementById('filter-sheet');
+      document.getElementById('open-filters-btn').addEventListener('click', function () {
+        sheet.classList.remove('hidden'); sheet.removeAttribute('hidden');
+      });
+      function closeSheet() {
+        sheet.classList.add('hidden'); sheet.setAttribute('hidden', '');
+      }
+      document.getElementById('close-filters-btn').addEventListener('click', closeSheet);
+      document.getElementById('apply-filters-btn').addEventListener('click', closeSheet);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14033E" />
+      <stop offset="100%" stop-color="#090024" />
+    </linearGradient>
+    <linearGradient id="ring" x1="24" y1="8" x2="40" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DF8BFF" />
+      <stop offset="45%" stop-color="#A947FF" />
+      <stop offset="100%" stop-color="#6B12E8" />
+    </linearGradient>
+    <linearGradient id="tail" x1="33" y1="34" x2="54" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CC73FF" />
+      <stop offset="100%" stop-color="#7A1CF5" />
+    </linearGradient>
+    <clipPath id="ringClip">
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M31.5 10C43.9 10 54 19.2 54 30.5C54 41.8 43.9 51 31.5 51C19.1 51 9 41.8 9 30.5C9 19.2 19.1 10 31.5 10ZM31.5 19.5C24.8 19.5 19.4 24.4 19.4 30.5C19.4 36.6 24.8 41.5 31.5 41.5C38.2 41.5 43.6 36.6 43.6 30.5C43.6 24.4 38.2 19.5 31.5 19.5Z"
+      />
+    </clipPath>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <path
+    fill="url(#ring)"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M31.5 10C43.9 10 54 19.2 54 30.5C54 41.8 43.9 51 31.5 51C19.1 51 9 41.8 9 30.5C9 19.2 19.1 10 31.5 10ZM31.5 19.5C24.8 19.5 19.4 24.4 19.4 30.5C19.4 36.6 24.8 41.5 31.5 41.5C38.2 41.5 43.6 36.6 43.6 30.5C43.6 24.4 38.2 19.5 31.5 19.5Z"
+  />
+  <g clip-path="url(#ringClip)" opacity="0.35">
+    <rect
+      x="28.5"
+      y="37.5"
+      width="27"
+      height="9.5"
+      rx="2.5"
+      fill="#16003B"
+      transform="rotate(42 42 42.2) translate(0 1.8)"
+    />
+  </g>
+  <rect
+    x="28.8"
+    y="37.6"
+    width="26.5"
+    height="9.2"
+    rx="2.2"
+    fill="url(#tail)"
+    transform="rotate(42 42 42.2)"
+  />
+</svg>

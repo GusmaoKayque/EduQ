@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Login e Cadastro</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-xl gap-gutter-xl">
+    <div class="flex flex-col gap-gutter-xl">
+      <header class="flex flex-col items-center gap-gutter-sm pt-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIFaFuGindtUaFYwTzSHKyW1qhPITvROcmKs5gAg_ofpnF-Hx42d0Ljj__rPn5VjM0FrCxFvUs02-qDRfa4YAJ1ufzNSVslMjrHrpB3ugYSkFnU8LUNo34yGjhm79ECMDzd0ecBzouknBHOL5UJIFgEZElJOlIB0J3-p8aVyHaurVDu5m7wpZ93bGbfwBMLieM72uGWwIvCwpl45nQGdZFFC8T-0zagiz1OAvBiBPQOIAAh3hNF7WdQw4" alt="EduQ" class="w-36 h-auto object-contain rounded-DEFAULT" data-stitch-original-src="0211ebd6683ed97c===../../uploads/logo-eduq-em-roxo-e-branco-cdd7ad.png">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-center">
+          Acesse sua conta para continuar seus estudos
+        </p>
+      </header>
+
+      <!-- Tabs Entrar / Criar conta -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="Autenticação" class="grid grid-cols-2 p-gutter-xs rounded-md bg-surface-container border border-outline-variant">
+          <button role="tab" id="tab-entrar" aria-selected="true" aria-controls="panel-entrar" tabindex="0" class="auth-tab min-h-[44px] rounded-DEFAULT bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Entrar</span>
+          </button>
+          <button role="tab" id="tab-cadastro" aria-selected="false" aria-controls="panel-cadastro" tabindex="-1" class="auth-tab min-h-[44px] rounded-DEFAULT text-on-surface-variant hover:text-on-surface inline-flex items-center justify-center">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Criar conta</span>
+          </button>
+        </div>
+
+        <!-- Painel Entrar -->
+        <section role="tabpanel" id="panel-entrar" aria-labelledby="tab-entrar" class="flex flex-col gap-gutter-lg">
+          <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">E-mail</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-gutter-lg pointer-events-none" aria-hidden="true">mail</span>
+                <input type="email" placeholder="camila.mendes@med.br" inputmode="email" class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline pl-12 pr-gutter-lg text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+              </div>
+            </label>
+
+            <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Senha</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-gutter-lg pointer-events-none" aria-hidden="true">lock</span>
+                <input type="password" placeholder="••••••••" autocomplete="current-password" class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline pl-12 pr-12 text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+                <button type="button" aria-label="Mostrar senha" class="min-h-[44px] min-w-[44px] absolute right-1 inline-flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </label>
+
+            <div class="flex justify-end">
+              <a href="#recuperar-senha" class="min-h-[44px] inline-flex items-center text-primary-light hover:underline">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Esqueci a senha</span>
+              </a>
+            </div>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-[52px] w-full px-gutter-xl rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center shadow-lg shadow-primary/25 hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary">Entrar</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Painel Criar conta -->
+        <section role="tabpanel" id="panel-cadastro" aria-labelledby="tab-cadastro" class="flex flex-col gap-gutter-lg hidden" hidden>
+          <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Nome completo</span>
+              <input type="text" placeholder="Dra. Camila Mendes" class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline px-gutter-lg text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">E-mail</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-gutter-lg pointer-events-none" aria-hidden="true">mail</span>
+                <input type="email" placeholder="camila.mendes@med.br" inputmode="email" class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline pl-12 pr-gutter-lg text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+              </div>
+            </label>
+
+            <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Senha</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-gutter-lg pointer-events-none" aria-hidden="true">lock</span>
+                <input type="password" placeholder="Mínimo 8 caracteres" autocomplete="new-password" class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline pl-12 pr-gutter-lg text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+              </div>
+            </label>
+
+            <label data-component-id="input-field-date" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Data da próxima prova (opcional)</span>
+              <input type="date" class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline px-gutter-lg text-body-md text-on-surface focus:border-primary-light focus:ring-1 focus:ring-primary-light focus:outline-none">
+            </label>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-[52px] w-full px-gutter-xl rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center shadow-lg shadow-primary/25 hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change mt-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary">Criar conta gratuita</span>
+            </button>
+          </form>
+        </section>
+      </div>
+    </div>
+
+    <footer class="flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="h-px flex-1 bg-outline-variant"></div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ou continue com</span>
+        <div class="h-px flex-1 bg-outline-variant"></div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-on-surface inline-flex items-center justify-center gap-gutter-sm hover:bg-surface-container-high">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 10.2v3.9h5.4c-.2 1.3-1.5 3.8-5.4 3.8-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.8 3.4 14.6 2.5 12 2.5 6.8 2.5 2.5 6.8 2.5 12s4.3 9.5 9.5 9.5c5.5 0 9.1-3.9 9.1-9.3 0-.6-.1-1.1-.2-1.6H12z"></path></svg>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Google</span>
+        </button>
+        <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-on-surface inline-flex items-center justify-center gap-gutter-sm hover:bg-surface-container-high">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.36 12.7c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.6 0-1.6-.8-2.7-.7-1.4 0-2.7.8-3.4 2.1-1.5 2.6-.4 6.4 1 8.5.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7 1.3 0 1.6.7 2.7.7 1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.2-.8-2.2-3.6zm-2.1-6.1c.6-.7 1-1.7.9-2.6-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.5.9.1 1.9-.5 2.5-1.2z"></path></svg>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Apple</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var tabEntrar = document.getElementById('tab-entrar');
+      var tabCadastro = document.getElementById('tab-cadastro');
+      var panelEntrar = document.getElementById('panel-entrar');
+      var panelCadastro = document.getElementById('panel-cadastro');
+
+      function activate(isLogin) {
+        tabEntrar.setAttribute('aria-selected', isLogin ? 'true' : 'false');
+        tabCadastro.setAttribute('aria-selected', isLogin ? 'false' : 'true');
+        tabEntrar.className = isLogin
+          ? 'auth-tab min-h-[44px] rounded-DEFAULT bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center'
+          : 'auth-tab min-h-[44px] rounded-DEFAULT text-on-surface-variant hover:text-on-surface inline-flex items-center justify-center';
+        tabCadastro.className = !isLogin
+          ? 'auth-tab min-h-[44px] rounded-DEFAULT bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center'
+          : 'auth-tab min-h-[44px] rounded-DEFAULT text-on-surface-variant hover:text-on-surface inline-flex items-center justify-center';
+        if (isLogin) {
+          panelEntrar.classList.remove('hidden'); panelEntrar.removeAttribute('hidden');
+          panelCadastro.classList.add('hidden'); panelCadastro.setAttribute('hidden', '');
+        } else {
+          panelCadastro.classList.remove('hidden'); panelCadastro.removeAttribute('hidden');
+          panelEntrar.classList.add('hidden'); panelEntrar.setAttribute('hidden', '');
+        }
+      }
+      tabEntrar.addEventListener('click', function () { activate(true); });
+      tabCadastro.addEventListener('click', function () { activate(false); });
+    })();
+  </script>
+
+
+</body></html>

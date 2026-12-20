@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Simulado em Andamento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-32">
+    <!-- Topo com cronômetro geral em destaque -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex flex-col gap-gutter-sm sticky top-0 bg-surface/95 z-30">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <button id="open-map-btn" type="button" class="min-h-[44px] px-gutter-md rounded-md bg-surface-container border border-outline-variant text-on-surface inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[20px] text-primary-light" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">14/50</span>
+        </button>
+
+        <div class="min-h-[40px] px-gutter-md rounded-full bg-primary-container border border-primary-light/50 inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-primary-light" aria-hidden="true">timer</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-primary-container tabular-nums">01:42:18</span>
+        </div>
+
+        <button id="open-finish-btn" type="button" class="min-h-[44px] px-gutter-md rounded-md bg-error-container border border-error/40 text-on-error-container inline-flex items-center justify-center">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Finalizar</span>
+        </button>
+      </div>
+
+      <div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+        <div class="h-full w-[28%] bg-gradient-to-r from-primary-light to-primary rounded-full"></div>
+      </div>
+    </header>
+
+    <main class="px-page-margin pt-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Pediatria</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">Questão 14 de 50</span>
+      </div>
+
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+        Menino de 4 anos é levado ao pronto atendimento por febre alta há 5 dias, hiperemia conjuntival bilateral não purulenta, lábios hiperemiados e fissurados, exantema polimorfo e linfonodomegalia cervical unilateral de 2,0 cm. Qual é o tratamento de primeira linha indicado para prevenir complicações cardiovasculares?
+      </p>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <button type="button" class="min-h-[56px] bg-surface-container border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md text-left hover:bg-surface-container-high">
+          <span class="w-9 h-9 rounded-full bg-surface-container-high border border-outline text-on-surface font-mono text-mono-md flex items-center justify-center shrink-0">A</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Amoxicilina com clavulanato por 10 dias.</span>
+        </button>
+        <button type="button" class="min-h-[56px] bg-primary-container border-2 border-primary-light rounded-md p-gutter-md flex items-center gap-gutter-md text-left">
+          <span class="w-9 h-9 rounded-full bg-primary text-on-primary font-mono text-mono-md flex items-center justify-center shrink-0">B</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Imunoglobulina humana endovenosa em dose única associada a ácido acetilsalicílico.</span>
+        </button>
+        <button type="button" class="min-h-[56px] bg-surface-container border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md text-left hover:bg-surface-container-high">
+          <span class="w-9 h-9 rounded-full bg-surface-container-high border border-outline text-on-surface font-mono text-mono-md flex items-center justify-center shrink-0">C</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Aciclovir endovenoso e hidratação venosa de manutenção.</span>
+        </button>
+        <button type="button" class="min-h-[56px] bg-surface-container border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md text-left hover:bg-surface-container-high">
+          <span class="w-9 h-9 rounded-full bg-surface-container-high border border-outline text-on-surface font-mono text-mono-md flex items-center justify-center shrink-0">D</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Prednisolona oral isolada por 14 dias com redução gradual.</span>
+        </button>
+      </div>
+    </main>
+
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low/95 border-t border-outline-variant px-page-margin py-gutter-md flex items-center gap-gutter-sm z-40">
+      <button type="button" aria-label="Marcar questão" class="min-h-[48px] min-w-[48px] rounded-md bg-surface-container border border-outline-variant text-warning inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flag</span>
+      </button>
+      <button type="button" class="min-h-[48px] px-gutter-lg rounded-md bg-surface-container border border-outline-variant text-on-surface inline-flex items-center justify-center shrink-0">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Pular</span>
+      </button>
+      <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-[48px] flex-1 px-gutter-lg rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center shadow-lg shadow-primary/25">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary">Próxima</span>
+      </button>
+    </footer>
+  </div>
+
+  <!-- Mapa de Questões -->
+  <div id="map-modal" class="fixed inset-0 bg-surface/85 z-50 flex items-end justify-center hidden" hidden>
+    <div class="w-full max-w-[390px] bg-surface-container border-t border-outline rounded-t-xl p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Mapa de questões</h2>
+        <button id="close-map-btn" type="button" aria-label="Fechar mapa" class="min-h-[44px] min-w-[44px] rounded-full bg-surface-container-high text-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-gutter-md flex-wrap">
+        <span class="inline-flex items-center gap-gutter-xs text-label-sm text-on-surface-variant"><span class="w-3 h-3 rounded-sm bg-primary"></span>Respondida</span>
+        <span class="inline-flex items-center gap-gutter-xs text-label-sm text-on-surface-variant"><span class="w-3 h-3 rounded-sm bg-warning"></span>Marcada</span>
+        <span class="inline-flex items-center gap-gutter-xs text-label-sm text-on-surface-variant"><span class="w-3 h-3 rounded-sm bg-surface-container-highest border border-outline"></span>Pulada/Aberta</span>
+      </div>
+      <div class="grid grid-cols-5 gap-gutter-sm">
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">1</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">2</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-warning text-on-warning font-mono text-mono-md">3</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">4</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-surface-container-highest border border-outline text-on-surface-variant font-mono text-mono-md">5</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">6</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">7</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">8</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-warning text-on-warning font-mono text-mono-md">9</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">10</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">11</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">12</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary text-on-primary font-mono text-mono-md">13</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-primary-container border-2 border-primary-light text-on-primary-container font-mono text-mono-md">14</button>
+        <button type="button" class="h-11 rounded-DEFAULT bg-surface-container-highest border border-outline text-on-surface-variant font-mono text-mono-md">15</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmação Finalizar Simulado -->
+  <div id="finish-modal" class="fixed inset-0 bg-surface/85 z-50 flex items-center justify-center p-gutter-lg hidden" hidden>
+    <div class="w-full max-w-[340px] bg-surface-container border border-outline rounded-xl p-gutter-xl flex flex-col gap-gutter-lg text-center">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Finalizar simulado?</h2>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Você ainda tem 36 questões não respondidas. Deseja encerrar e ver o resultado agora?</p>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button id="cancel-finish-btn" type="button" class="min-h-[44px] rounded-md bg-surface-container-high border border-outline text-on-surface font-label text-label-lg">Continuar</button>
+        <button type="button" class="min-h-[44px] rounded-md bg-primary border border-primary-light/40 text-on-primary font-label text-label-lg">Encerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var mapModal = document.getElementById('map-modal');
+      var finishModal = document.getElementById('finish-modal');
+      document.getElementById('open-map-btn').addEventListener('click', function () {
+        mapModal.classList.remove('hidden'); mapModal.removeAttribute('hidden');
+      });
+      document.getElementById('close-map-btn').addEventListener('click', function () {
+        mapModal.classList.add('hidden'); mapModal.setAttribute('hidden', '');
+      });
+      document.getElementById('open-finish-btn').addEventListener('click', function () {
+        finishModal.classList.remove('hidden'); finishModal.removeAttribute('hidden');
+      });
+      document.getElementById('cancel-finish-btn').addEventListener('click', function () {
+        finishModal.classList.add('hidden'); finishModal.setAttribute('hidden', '');
+      });
+    })();
+  </script>
+
+
+</body></html>

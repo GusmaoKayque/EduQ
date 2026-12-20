@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Splash</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col items-center justify-between px-page-margin py-section relative overflow-hidden">
+    <div class="w-64 h-64 rounded-full bg-primary/20 blur-3xl absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></div>
+
+    <div class="h-12" aria-hidden="true"></div>
+
+    <div class="flex flex-col items-center gap-gutter-lg relative z-10">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIFaFuGindtUaFYwTzSHKyW1qhPITvROcmKs5gAg_ofpnF-Hx42d0Ljj__rPn5VjM0FrCxFvUs02-qDRfa4YAJ1ufzNSVslMjrHrpB3ugYSkFnU8LUNo34yGjhm79ECMDzd0ecBzouknBHOL5UJIFgEZElJOlIB0J3-p8aVyHaurVDu5m7wpZ93bGbfwBMLieM72uGWwIvCwpl45nQGdZFFC8T-0zagiz1OAvBiBPQOIAAh3hNF7WdQw4" alt="EduQ" class="w-52 h-auto object-contain rounded-lg" data-stitch-original-src="0211ebd6683ed97c===../../uploads/logo-eduq-em-roxo-e-branco-cdd7ad.png">
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-center">
+        Qualificação médica para Residência e Revalida
+      </p>
+    </div>
+
+    <div class="w-full max-w-[240px] flex flex-col items-center gap-gutter-md relative z-10">
+      <div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" aria-label="Carregando plataforma">
+        <div class="h-full w-2/3 bg-gradient-to-r from-primary-light to-primary rounded-full"></div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+        Carregando banco de questões...
+      </span>
+    </div>
+  </main>
+
+
+</body></html>

@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/*.db
+data/*.db-*
+data/banco_revalida_limpo.json
+data/reports/
+test-results/
+playwright-report/

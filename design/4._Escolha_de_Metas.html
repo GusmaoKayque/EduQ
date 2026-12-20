@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Escolha de Metas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-xl gap-gutter-xl">
+    <header class="flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between">
+        <button type="button" aria-label="Voltar" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="min-h-[44px] min-w-[44px] rounded-md bg-surface-container border border-outline-variant text-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Primeiro acesso</span>
+      </div>
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+        Personalize sua meta diária
+      </h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+        Escolha suas áreas de foco e o ritmo ideal para sua rotina de Residência e Revalida.
+      </p>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl">
+      <!-- Especialidades -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">
+          Especialidades de interesse
+        </h2>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="goal-chip min-h-[44px] px-gutter-lg rounded-full bg-primary-container border border-primary-light text-on-primary-container inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-primary-light" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Clínica Médica</span>
+          </button>
+          <button type="button" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="goal-chip min-h-[44px] px-gutter-lg rounded-full bg-primary-container border border-primary-light text-on-primary-container inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-primary-light" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Pediatria</span>
+          </button>
+          <button type="button" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="goal-chip min-h-[44px] px-gutter-lg rounded-full bg-surface-container border border-outline-variant text-on-surface-variant inline-flex items-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Cirurgia Geral</span>
+          </button>
+          <button type="button" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="goal-chip min-h-[44px] px-gutter-lg rounded-full bg-primary-container border border-primary-light text-on-primary-container inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-primary-light" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Ginecologia e Obstetrícia</span>
+          </button>
+          <button type="button" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="goal-chip min-h-[44px] px-gutter-lg rounded-full bg-surface-container border border-outline-variant text-on-surface-variant inline-flex items-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Medicina Preventiva</span>
+          </button>
+          <button type="button" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="goal-chip min-h-[44px] px-gutter-lg rounded-full bg-surface-container border border-outline-variant text-on-surface-variant inline-flex items-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Cardiologia</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Meta diária -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">
+          Meta diária de questões
+        </h2>
+        <div class="grid grid-cols-4 gap-gutter-sm">
+          <button type="button" class="meta-btn min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center text-on-surface-variant">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">10</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Leve</span>
+          </button>
+          <button type="button" class="meta-btn min-h-[56px] rounded-md bg-primary-container border-2 border-primary-light flex flex-col items-center justify-center text-on-primary-container">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">20</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Ideal</span>
+          </button>
+          <button type="button" class="meta-btn min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center text-on-surface-variant">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">30</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Forte</span>
+          </button>
+          <button type="button" class="meta-btn min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center text-on-surface-variant">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">50</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Intenso</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Horário do lembrete -->
+      <section class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-11 h-11 rounded-md bg-primary-container flex items-center justify-center text-primary-light">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications_active</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Lembrete diário</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Notificar para manter a ofensiva</span>
+          </div>
+        </div>
+        <input type="time" value="19:30" aria-label="Horário do lembrete" class="min-h-[44px] rounded-md bg-surface-container-high border border-outline px-gutter-sm font-mono text-mono-md text-on-surface tabular-nums focus:border-primary-light focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+      </section>
+    </main>
+
+    <footer>
+      <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-[52px] w-full px-gutter-xl rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center shadow-lg shadow-primary/25 hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary">Salvar metas e começar</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>

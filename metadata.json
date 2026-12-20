@@ -1,0 +1,6 @@
+{
+  "name": "EduQ",
+  "description": "Qualificação médica para Residência Médica e Revalida com banco de questões, gabarito comentado, simulados cronometrados e caderno de erros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

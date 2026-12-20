@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Início</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-28">
+    <!-- Top Header com Logo EduQ -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIFaFuGindtUaFYwTzSHKyW1qhPITvROcmKs5gAg_ofpnF-Hx42d0Ljj__rPn5VjM0FrCxFvUs02-qDRfa4YAJ1ufzNSVslMjrHrpB3ugYSkFnU8LUNo34yGjhm79ECMDzd0ecBzouknBHOL5UJIFgEZElJOlIB0J3-p8aVyHaurVDu5m7wpZ93bGbfwBMLieM72uGWwIvCwpl45nQGdZFFC8T-0zagiz1OAvBiBPQOIAAh3hNF7WdQw4" alt="EduQ" class="h-8 w-auto object-contain rounded-sm" data-stitch-original-src="0211ebd6683ed97c===../../uploads/logo-eduq-em-roxo-e-branco-cdd7ad.png">
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <div class="min-h-[36px] px-gutter-md rounded-full bg-surface-container border border-outline-variant inline-flex items-center gap-gutter-xs" title="Ofensiva de dias seguidos">
+          <span class="material-symbols-outlined text-[18px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">14</span>
+        </div>
+        <button type="button" aria-label="Notificações" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="min-h-[44px] min-w-[44px] rounded-md bg-surface-container border border-outline-variant text-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+      <!-- Saudação -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+          Olá, Dra. Camila
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          Faltam 42 dias para a prova do ENARE / Revalida. Mantenha o foco!
+        </p>
+      </section>
+
+      <!-- Card Continuar de onde parou -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-lg shadow-surface/40">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Continuar de onde parou</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">INEP 2024 • Clínica Médica</h2>
+          </div>
+          <span class="material-symbols-outlined text-primary-light text-[24px]" aria-hidden="true">stethoscope</span>
+        </header>
+        <div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+          <div class="h-full w-3/5 bg-gradient-to-r from-primary-light to-primary rounded-full"></div>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">12 de 20 questões</span>
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-[44px] px-gutter-lg rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary">Continuar</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Meta diária com anel de progresso -->
+      <section class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Meta diária</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">
+            12 de 20 questões resolvidas hoje
+          </p>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-success">Faltam 8 para manter sua ofensiva</span>
+        </div>
+        <div class="relative w-16 h-16 shrink-0 flex items-center justify-center">
+          <svg class="w-16 h-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="6" fill="none" class="text-surface-container-highest"></circle>
+            <circle cx="32" cy="32" r="26" stroke="url(#gradMeta)" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="163.36" stroke-dashoffset="65.34"></circle>
+            <defs>
+              <linearGradient id="gradMeta" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#C77DFF"></stop>
+                <stop offset="100%" stop-color="#7B1FF2"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface absolute tabular-nums">60%</span>
+        </div>
+      </section>
+
+      <!-- Atalhos rápidos -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Acesso rápido</h2>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button type="button" class="min-h-[68px] bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md hover:bg-surface-container-high text-left">
+            <div class="w-10 h-10 rounded-md bg-primary-container text-primary-light flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shuffle</span>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Questão aleatória</span>
+          </button>
+          <button type="button" class="min-h-[68px] bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md hover:bg-surface-container-high text-left">
+            <div class="w-10 h-10 rounded-md bg-error-container text-error flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Meus erros</span>
+          </button>
+          <button type="button" class="min-h-[68px] bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md hover:bg-surface-container-high text-left">
+            <div class="w-10 h-10 rounded-md bg-warning-container text-warning flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark</span>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Favoritas</span>
+          </button>
+          <button type="button" class="min-h-[68px] bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-md hover:bg-surface-container-high text-left">
+            <div class="w-10 h-10 rounded-md bg-success-container text-success flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Simulado rápido</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Especialidades em destaque (carrossel) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Especialidades em destaque</h2>
+          <a href="#todas" class="text-primary-light font-label text-label-md">Ver todas</a>
+        </div>
+        <div class="flex gap-gutter-md overflow-x-auto pb-gutter-xs -mx-page-margin px-page-margin">
+          <article class="min-w-[168px] bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shrink-0">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-primary-light text-[24px]" aria-hidden="true">cardiology</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-success tabular-nums">82%</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Cardiologia</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">1.240 questões</span>
+            </div>
+          </article>
+
+          <article class="min-w-[168px] bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shrink-0">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-primary-light text-[24px]" aria-hidden="true">child_care</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-light tabular-nums">74%</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Pediatria</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">980 questões</span>
+            </div>
+          </article>
+
+          <article class="min-w-[168px] bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shrink-0">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-primary-light text-[24px]" aria-hidden="true">surgical</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-warning tabular-nums">61%</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Cirurgia Geral</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">860 questões</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Seu ponto fraco da semana -->
+      <article class="bg-surface-container border border-warning/40 rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="inline-flex items-center gap-gutter-xs text-warning">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">trending_down</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Seu ponto fraco da semana</span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Pré-natal de Alto Risco</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">48% de acerto • 15 questões para revisar</p>
+        </div>
+        <button type="button" class="min-h-[44px] px-gutter-md rounded-md bg-surface-container-high border border-outline text-on-surface shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Revisar</span>
+        </button>
+      </article>
+    </main>
+
+    <!-- Barra inferior fixa (5 abas + CTA central) -->
+    <nav aria-label="Navegação principal" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low/95 border-t border-outline-variant px-gutter-sm py-gutter-sm z-40">
+      <div class="grid grid-cols-5 items-center">
+        <a href="#inicio" aria-current="page" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-primary-light">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Início</span>
+        </a>
+        <a href="#questoes" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">quiz</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Questões</span>
+        </a>
+        <a href="#simulados" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface relative">
+          <span class="w-11 h-11 -mt-5 rounded-full bg-primary border border-primary-light/50 text-on-primary shadow-lg shadow-primary/30 flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">play_arrow</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Simulados</span>
+        </a>
+        <a href="#desempenho" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Desempenho</span>
+        </a>
+        <a href="#perfil" class="min-h-[48px] flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Perfil</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

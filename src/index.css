@@ -1,0 +1,191 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: dark;
+  --eduq-primary: #7B1FF2;
+  --eduq-on-primary: #FFFFFF;
+  --eduq-primary-light: #C77DFF;
+  --eduq-primary-container: #270058;
+  --eduq-on-primary-container: #EBDCFF;
+  --eduq-secondary: #C77DFF;
+  --eduq-on-secondary: #2E004D;
+  --eduq-secondary-container: #34285A;
+  --eduq-on-secondary-container: #E7DEFF;
+  --eduq-surface: #0D0033;
+  --eduq-surface-container-low: #130540;
+  --eduq-surface-container: #1A0B4D;
+  --eduq-surface-container-high: #251466;
+  --eduq-surface-container-highest: #34285A;
+  --eduq-on-surface: #FFFFFF;
+  --eduq-on-surface-variant: #B8A9E0;
+  --eduq-outline: #4A3F72;
+  --eduq-outline-variant: #2B1E5C;
+  --eduq-success: #2ECC71;
+  --eduq-on-success: #00210C;
+  --eduq-success-container: #003919;
+  --eduq-on-success-container: #C3FFCD;
+  --eduq-error: #FF5C7A;
+  --eduq-on-error: #400011;
+  --eduq-error-container: #670020;
+  --eduq-on-error-container: #FFD9DC;
+  --eduq-warning: #FFC857;
+  --eduq-on-warning: #261900;
+  --eduq-warning-container: #412D00;
+  --eduq-on-warning-container: #FFDEA4;
+}
+
+.light {
+  color-scheme: light;
+  --eduq-primary: #6D14E3;
+  --eduq-on-primary: #FFFFFF;
+  --eduq-primary-light: #6D14E3;
+  --eduq-primary-container: #EFE5FF;
+  --eduq-on-primary-container: #36007A;
+  --eduq-secondary: #8939F5;
+  --eduq-on-secondary: #FFFFFF;
+  --eduq-secondary-container: #EAE1FA;
+  --eduq-on-secondary-container: #2E004D;
+  --eduq-surface: #F5F2FA;
+  --eduq-surface-container-low: #EEEAF6;
+  --eduq-surface-container: #FFFFFF;
+  --eduq-surface-container-high: #F1ECFA;
+  --eduq-surface-container-highest: #E3DCF3;
+  --eduq-on-surface: #140838;
+  --eduq-on-surface-variant: #564782;
+  --eduq-outline: #B8A9D9;
+  --eduq-outline-variant: #E1D8F5;
+  --eduq-success: #158947;
+  --eduq-on-success: #FFFFFF;
+  --eduq-success-container: #DCF7E7;
+  --eduq-on-success-container: #0B4D27;
+  --eduq-error: #C92A4C;
+  --eduq-on-error: #FFFFFF;
+  --eduq-error-container: #FDE7EC;
+  --eduq-on-error-container: #750E27;
+  --eduq-warning: #A36B00;
+  --eduq-on-warning: #FFFFFF;
+  --eduq-warning-container: #FFF3D4;
+  --eduq-on-warning-container: #5B3900;
+}
+
+@theme inline {
+  --color-primary: var(--eduq-primary);
+  --color-on-primary: var(--eduq-on-primary);
+  --color-primary-light: var(--eduq-primary-light);
+  --color-primary-container: var(--eduq-primary-container);
+  --color-on-primary-container: var(--eduq-on-primary-container);
+  --color-secondary: var(--eduq-secondary);
+  --color-on-secondary: var(--eduq-on-secondary);
+  --color-secondary-container: var(--eduq-secondary-container);
+  --color-on-secondary-container: var(--eduq-on-secondary-container);
+  --color-surface: var(--eduq-surface);
+  --color-surface-container-low: var(--eduq-surface-container-low);
+  --color-surface-container: var(--eduq-surface-container);
+  --color-surface-container-high: var(--eduq-surface-container-high);
+  --color-surface-container-highest: var(--eduq-surface-container-highest);
+  --color-on-surface: var(--eduq-on-surface);
+  --color-on-surface-variant: var(--eduq-on-surface-variant);
+  --color-outline: var(--eduq-outline);
+  --color-outline-variant: var(--eduq-outline-variant);
+  --color-success: var(--eduq-success);
+  --color-on-success: var(--eduq-on-success);
+  --color-success-container: var(--eduq-success-container);
+  --color-on-success-container: var(--eduq-on-success-container);
+  --color-error: var(--eduq-error);
+  --color-on-error: var(--eduq-on-error);
+  --color-error-container: var(--eduq-error-container);
+  --color-on-error-container: var(--eduq-on-error-container);
+  --color-warning: var(--eduq-warning);
+  --color-on-warning: var(--eduq-on-warning);
+  --color-warning-container: var(--eduq-warning-container);
+  --color-on-warning-container: var(--eduq-on-warning-container);
+
+  --font-display: "Plus Jakarta Sans", "Google Sans", system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", "Google Sans", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", "Google Sans", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-label: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--eduq-surface);
+    color: var(--eduq-on-surface);
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  [role="button"],
+  [role="tab"] {
+    cursor: pointer;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+.material-symbols-outlined.icon-filled {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes eduq-progress {
+  0% {
+    width: 12%;
+  }
+  65% {
+    width: 78%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes eduq-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-eduq-progress {
+  animation: eduq-progress 1.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-eduq-fade-in {
+  animation: eduq-fade-in 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

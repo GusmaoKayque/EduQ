@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Favoritas e Anotações</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-24">
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <button type="button" aria-label="Voltar" class="min-h-[44px] min-w-[44px] rounded-md bg-surface-container border border-outline-variant text-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Favoritas e anotações</h1>
+        <div class="w-11" aria-hidden="true"></div>
+      </div>
+
+      <!-- Busca -->
+      <div class="relative flex items-center">
+        <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-gutter-lg pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" placeholder="Buscar em favoritas ou anotações..." class="min-h-[48px] w-full rounded-md bg-surface-container border border-outline pl-12 pr-gutter-lg text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-light focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+      </div>
+
+      <!-- Abas Favoritas / Anotações -->
+      <div role="tablist" aria-label="Coleções salvas" class="grid grid-cols-2 p-gutter-xs rounded-md bg-surface-container border border-outline-variant">
+        <button role="tab" id="tab-fav" aria-selected="true" class="min-h-[44px] rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg">Favoritas (24)</button>
+        <button role="tab" id="tab-notes" aria-selected="false" class="min-h-[44px] rounded-DEFAULT text-on-surface-variant font-label text-label-lg">Anotações (11)</button>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-md">
+      <!-- Painel Favoritas -->
+      <section id="panel-fav" class="flex flex-col gap-gutter-md">
+        <article class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Cardiologia • INEP 2024</span>
+            <span class="material-symbols-outlined text-warning text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+            Conduta imediata no IAM com supradesnivelamento de ST e janela para angioplastia primária.
+          </p>
+        </article>
+
+        <article class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Pediatria • INEP 2023</span>
+            <span class="material-symbols-outlined text-warning text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+            Critérios diagnósticos da Doença de Kawasaki e indicação de imunoglobulina endovenosa.
+          </p>
+        </article>
+      </section>
+
+      <!-- Painel Anotações -->
+      <section id="panel-notes" class="flex flex-col gap-gutter-md hidden" hidden>
+        <article class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-light">Ginecologia • Q. 42</span>
+            <button type="button" class="text-primary-light font-label text-label-sm inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>Editar
+            </button>
+          </div>
+          <textarea rows="3" aria-label="Texto da anotação" class="w-full rounded-md bg-surface-container-low border border-outline p-gutter-sm text-body-md text-on-surface focus:border-primary-light focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">Sulfato de magnésio na pré-eclâmpsia grave: esquema de Zuspan (ataque 4g EV + manutenção 1-2g/h). Vigiar reflexo patelar, diurese e FR.</textarea>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var tFav = document.getElementById('tab-fav');
+      var tNotes = document.getElementById('tab-notes');
+      var pFav = document.getElementById('panel-fav');
+      var pNotes = document.getElementById('panel-notes');
+      function switchTab(fav) {
+        tFav.setAttribute('aria-selected', fav ? 'true' : 'false');
+        tNotes.setAttribute('aria-selected', fav ? 'false' : 'true');
+        tFav.className = fav ? 'min-h-[44px] rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg' : 'min-h-[44px] rounded-DEFAULT text-on-surface-variant font-label text-label-lg';
+        tNotes.className = !fav ? 'min-h-[44px] rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg' : 'min-h-[44px] rounded-DEFAULT text-on-surface-variant font-label text-label-lg';
+        if (fav) { pFav.classList.remove('hidden'); pFav.removeAttribute('hidden'); pNotes.classList.add('hidden'); pNotes.setAttribute('hidden', ''); }
+        else { pNotes.classList.remove('hidden'); pNotes.removeAttribute('hidden'); pFav.classList.add('hidden'); pFav.setAttribute('hidden', ''); }
+      }
+      tFav.addEventListener('click', function () { switchTab(true); });
+      tNotes.addEventListener('click', function () { switchTab(false); });
+    })();
+  </script>
+
+
+</body></html>

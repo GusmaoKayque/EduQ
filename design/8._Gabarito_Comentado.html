@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQ — Resultado e Gabarito Comentado</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b234b5a3f82e75===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7B1FF2',
+        'on-primary': '#FFFFFF',
+        'primary-light': '#C77DFF',
+        'primary-container': '#270058',
+        'on-primary-container': '#EBDCFF',
+        'secondary': '#C77DFF',
+        'on-secondary': '#2E004D',
+        'secondary-container': '#34285A',
+        'on-secondary-container': '#E7DEFF',
+        'surface': '#0D0033',
+        'surface-container-low': '#130540',
+        'surface-container': '#1A0B4D',
+        'surface-container-high': '#251466',
+        'surface-container-highest': '#34285A',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B8A9E0',
+        'outline': '#4A3F72',
+        'outline-variant': '#2B1E5C',
+        'success': '#2ECC71',
+        'on-success': '#00210C',
+        'success-container': '#003919',
+        'on-success-container': '#C3FFCD',
+        'error': '#FF5C7A',
+        'on-error': '#400011',
+        'error-container': '#670020',
+        'on-error-container': '#FFD9DC',
+        'warning': '#FFC857',
+        'on-warning': '#261900',
+        'warning-container': '#412D00',
+        'on-warning-container': '#FFDEA4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Google Sans"', 'sans-serif'],
+        'headline': ['"Google Sans"', 'sans-serif'],
+        'title': ['"Google Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-28">
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between">
+      <button type="button" aria-label="Voltar" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="min-h-[44px] min-w-[44px] rounded-md bg-surface-container border border-outline-variant text-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </button>
+      <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface tabular-nums">Questão 7 de 20</span>
+      <button type="button" aria-label="Favoritar questão" class="min-h-[44px] min-w-[44px] rounded-md bg-surface-container border border-outline-variant text-warning inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+      </button>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+      <!-- Banner de Acerto -->
+      <section class="rounded-xl bg-success-container border border-success/50 p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-success text-[32px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-success-container">Você acertou!</h1>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-success-container tabular-nums">74% da comunidade acertou esta questão</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Alternativa correta destacada -->
+      <div class="rounded-md bg-success-container/60 border-2 border-success p-gutter-md flex items-center gap-gutter-md">
+        <span class="w-9 h-9 rounded-full bg-success text-on-success font-mono text-mono-md flex items-center justify-center shrink-0">B</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface flex-1">AAS, clopidogrel, anticoagulação e angioplastia primária imediata (ou fibrinólise se indisponível).</span>
+      </div>
+
+      <!-- Ações rápidas da questão -->
+      <div class="grid grid-cols-4 gap-gutter-sm">
+        <button type="button" class="min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[20px] text-warning" aria-hidden="true">bookmark</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Favoritar</span>
+        </button>
+        <button type="button" class="min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[20px] text-primary-light" aria-hidden="true">edit_note</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Anotar</span>
+        </button>
+        <button type="button" class="min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[20px] text-error" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Caderno</span>
+        </button>
+        <button type="button" class="min-h-[56px] rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">report</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Reportar</span>
+        </button>
+      </div>
+
+      <!-- Explicação principal -->
+      <section class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm text-primary-light">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">clinical_notes</span>
+          <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Explicação</h2>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          O paciente apresenta síndrome coronariana aguda com supradesnivelamento do segmento ST (IAMCSST). A terapia de reperfusão imediata — preferencialmente angioplastia primária em até 90 minutos (ou 120 min em transferência) — associada à dupla antiagregação plaquetária (AAS + inibidor P2Y12) e anticoagulação reduz significativamente a mortalidade.
+        </p>
+      </section>
+
+      <!-- Por que as outras estão incorretas -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Por que as outras estão incorretas</h2>
+
+        <details class="bg-surface-container border border-outline-variant rounded-md p-gutter-md" open>
+          <summary class="flex items-center justify-between cursor-pointer list-none min-h-[36px]">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-error">Alternativa A — Incorreta</span>
+            <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-sm">
+            Alta hospitalar diante de dor anginosa típica e supra de ST coloca o paciente em risco iminente de arritmia fatal e choque cardiogênico.
+          </p>
+        </details>
+
+        <details class="bg-surface-container border border-outline-variant rounded-md p-gutter-md">
+          <summary class="flex items-center justify-between cursor-pointer list-none min-h-[36px]">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-error">Alternativa C — Incorreta</span>
+            <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-sm">
+            O teste ergométrico é contraindicado na fase aguda do infarto por risco de ruptura miocárdica e morte súbita.
+          </p>
+        </details>
+
+        <details class="bg-surface-container border border-outline-variant rounded-md p-gutter-md">
+          <summary class="flex items-center justify-between cursor-pointer list-none min-h-[36px]">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-error">Alternativa D — Incorreta</span>
+            <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-sm">
+            Com supra de ST diagnóstico, não se deve aguardar curva de troponina para iniciar a reperfusão.
+          </p>
+        </details>
+
+        <details class="bg-surface-container border border-outline-variant rounded-md p-gutter-md">
+          <summary class="flex items-center justify-between cursor-pointer list-none min-h-[36px]">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-error">Alternativa E — Incorreta</span>
+            <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">expand_more</span>
+          </summary>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-sm">
+            Nitroprussiato não substitui a reperfusão coronariana e pode causar hipotensão e roubo de fluxo coronariano.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low/95 border-t border-outline-variant px-page-margin py-gutter-md z-40">
+      <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-12 w-full px-gutter-xl rounded-md bg-primary border border-primary-light/40 text-on-primary inline-flex items-center justify-center gap-gutter-sm shadow-lg shadow-primary/25">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary">Próxima questão</span>
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>
