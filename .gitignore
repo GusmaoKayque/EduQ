@@ -12,3 +12,4 @@ data/banco_revalida_limpo.json
 data/reports/
 test-results/
 playwright-report/
+.vercel
